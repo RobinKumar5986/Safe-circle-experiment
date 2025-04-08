@@ -1,0 +1,21 @@
+package com.kgJr.safecircle
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import com.kgJr.safecircle.ui_util.navgraph.Graphs
+import com.kgJr.safecircle.ui_util.theme.SafeCircleTheme
+import dagger.hilt.android.AndroidEntryPoint
+
+
+@AndroidEntryPoint
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            SafeCircleTheme {
+                Graphs(destination = "SplashScreen")
+            }
+        }
+    }
+}
