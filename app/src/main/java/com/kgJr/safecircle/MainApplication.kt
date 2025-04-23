@@ -13,7 +13,6 @@ class MainApplication : Application() {
      */
 
     companion object {
-
     }
 
     @Override

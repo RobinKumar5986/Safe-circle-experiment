@@ -10,6 +10,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -28,6 +31,7 @@ fun PermissionItemCard(
     icon: ImageVector,
     title: String,
     description: String,
+    isGranted: Boolean,
     onClick: () -> Unit
 ) {
     Card(
@@ -51,7 +55,7 @@ fun PermissionItemCard(
                 modifier = Modifier.size(28.dp)
             )
             Spacer(modifier = Modifier.width(16.dp))
-            Column {
+            Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = title,
                     color = Color.White,
@@ -65,6 +69,12 @@ fun PermissionItemCard(
                     fontSize = 14.sp
                 )
             }
+            Icon(
+                imageVector = if (isGranted) Icons.Default.Check else Icons.Default.Close,
+                contentDescription = if (isGranted) "Granted" else "Denied",
+                tint = if (isGranted) Color(0xFF4CAF50) else Color(0xFFF44336),
+                modifier = Modifier.size(24.dp)
+            )
         }
     }
 }

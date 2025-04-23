@@ -3,14 +3,12 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
 
-
     id("kotlin-kapt")
-    id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin") version "2.0.1"
-    id("com.google.dagger.hilt.android")
-    kotlin("kapt")
     id("kotlin-parcelize")
+    id("com.google.dagger.hilt.android")
+    id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin") version "2.0.1"
     alias(libs.plugins.kotlinx.serialization)
-
+//    id("com.google.gms.google-services")
 }
 
 android {
@@ -87,5 +85,14 @@ dependencies {
     implementation("com.google.dagger:hilt-android:2.51.1")
     kapt("com.google.dagger:hilt-compiler:2.51.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.0.0")
+
+    //Google Map dependency
+    implementation("com.google.maps.android:maps-compose:6.4.1")
+    implementation ("com.google.maps.android:maps-utils-ktx:3.4.0")
+
+    // Google Play Services Location (Fused Location Provider)
+    implementation("com.google.android.gms:play-services-location:21.2.0")
+
+    implementation("androidx.work:work-runtime-ktx:2.9.0")
 
 }
