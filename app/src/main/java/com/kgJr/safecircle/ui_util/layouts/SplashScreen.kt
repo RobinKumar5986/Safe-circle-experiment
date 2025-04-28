@@ -32,6 +32,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.kgJr.safecircle.ui_util.layouts.uiModels.PermissionItemData
+import com.kgJr.safecircle.ui_util.navgraph.subgraph.NavScreeId
 import com.kgJr.safecircle.ui_util.services.LogService
 import com.kgJr.safecircle.ui_util.services.ServiceState
 import com.kgJr.safecircle.ui_util.utilFunc.LocationUtils
@@ -39,7 +40,9 @@ import com.kgJr.safecircle.ui_util.utilFunc.NotificationUtils
 
 @SuppressLint("SuspiciousIndentation")
 @Composable
-fun SplashScreen() {
+fun SplashScreen(
+    nav: (id: NavScreeId) -> Unit
+) {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
 
@@ -151,6 +154,13 @@ fun SplashScreen() {
                 }
             ) {
                 Text("Stop service")
+            }
+            Button(
+                onClick = {
+                    nav(NavScreeId.REALM_SCREEN)
+                }
+            ) {
+                Text("Move to Realm Screen")
             }
         }
     }

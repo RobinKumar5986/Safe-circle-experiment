@@ -1,4 +1,4 @@
-package com.kgJr.safecircle.realmObjects
+package com.kgJr.safecircle.data.local.realmObjects
 
 import io.realm.kotlin.types.EmbeddedRealmObject
 

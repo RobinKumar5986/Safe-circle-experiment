@@ -1,4 +1,4 @@
-package com.kgJr.safecircle.realmObjects
+package com.kgJr.safecircle.data.local.realmObjects
 
 import io.realm.kotlin.ext.backlinks
 import io.realm.kotlin.query.RealmResults

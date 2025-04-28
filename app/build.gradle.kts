@@ -9,6 +9,8 @@ plugins {
     id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin") version "2.0.1"
     alias(libs.plugins.kotlinx.serialization)
 //    id("com.google.gms.google-services")
+
+    id("io.realm.kotlin")
 }
 
 android {
@@ -94,5 +96,8 @@ dependencies {
     implementation("com.google.android.gms:play-services-location:21.2.0")
 
     implementation("androidx.work:work-runtime-ktx:2.9.0")
+
+    //realmDb Dependency
+    implementation("io.realm.kotlin:library-base:3.0.0")
 
 }
