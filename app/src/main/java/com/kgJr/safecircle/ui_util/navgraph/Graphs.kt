@@ -21,3 +21,4 @@ fun Graphs(navController: NavHostController = rememberNavController(), modifier:
     }
 
 }
+

@@ -162,6 +162,14 @@ fun SplashScreen(
             ) {
                 Text("Move to Realm Screen")
             }
+
+            Button(
+                onClick = {
+                    nav(NavScreeId.FIRE_STORE_SCREEN)
+                }
+            ) {
+                Text("Move to FireStore Screen")
+            }
         }
     }
 }

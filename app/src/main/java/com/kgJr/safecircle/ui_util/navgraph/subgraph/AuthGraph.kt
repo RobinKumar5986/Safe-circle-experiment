@@ -19,6 +19,3 @@ fun NavGraphBuilder.authScreenGraph(navController: NavController) {
     }
 }
 
-enum class NavScreeId{
-    REALM_SCREEN
-}

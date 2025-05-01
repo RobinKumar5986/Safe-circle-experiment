@@ -24,5 +24,8 @@ sealed class AuthScreenGraph {
 
     @Serializable
     data object RealmScreen: AuthScreenGraph()
+
+    @Serializable
+    data object FireStoreScreen: AuthScreenGraph()
 }
 
