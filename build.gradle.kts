@@ -9,6 +9,7 @@ plugins {
     alias(libs.plugins.kotlinx.serialization) apply false
 
     id("io.realm.kotlin") version "3.0.0" apply false
+
 }
 
 tasks.register("clean", Delete::class){

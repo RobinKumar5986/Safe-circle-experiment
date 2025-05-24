@@ -1,5 +1,6 @@
 package com.kgJr.safecircle.ui_util.layouts.uiModels
 
+import android.util.Log
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -9,6 +10,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
+import com.google.firebase.database.FirebaseDatabase
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -77,6 +79,21 @@ fun FireStoreScreen() {
 
                 Spacer(modifier = Modifier.height(16.dp))
                 Button(onClick = {
+                    val database = FirebaseDatabase.getInstance()
+                    val usersRef = database.getReference("users")
+
+                    val userId = "<SOME_ID>"
+                    val userData = mapOf("name" to "Alice", "age" to 28)
+
+                    if (userId != null) {
+                        usersRef.child(userId).setValue(userData)
+                            .addOnSuccessListener {
+                                Log.d("RealtimeDB", "Data saved successfully with ID: $userId")
+                            }
+                            .addOnFailureListener { e ->
+                                Log.e("RealtimeDB", "Error saving data", e)
+                            }
+                    }
                     coroutineScope.launch {
                         sheetState.hide()
                     }.invokeOnCompletion {

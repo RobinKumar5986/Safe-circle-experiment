@@ -8,9 +8,11 @@ plugins {
     id("com.google.dagger.hilt.android")
     id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin") version "2.0.1"
     alias(libs.plugins.kotlinx.serialization)
-//    id("com.google.gms.google-services")
 
     id("io.realm.kotlin")
+
+    //firebase dependency
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -99,5 +101,11 @@ dependencies {
 
     //realmDb Dependency
     implementation("io.realm.kotlin:library-base:3.0.0")
+
+    //firebase dependency
+    implementation(platform("com.google.firebase:firebase-bom:33.13.0"))
+    implementation ("com.google.firebase:firebase-firestore-ktx")
+    implementation ("com.google.firebase:firebase-database")
+
 
 }

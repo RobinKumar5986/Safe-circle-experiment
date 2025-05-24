@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.kgJr.safecircle" />
+                  <option name="mobileSdkAppId" value="1:622665600315:android:0f3358b6d7ed63458b3b1e" />
+                  <option name="projectId" value="bhandara-android" />
+                  <option name="projectNumber" value="622665600315" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
