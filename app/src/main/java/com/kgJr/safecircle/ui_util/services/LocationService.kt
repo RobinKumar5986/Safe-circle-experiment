@@ -105,7 +105,7 @@ class LocationService : Service() {
 
     private fun showLocationNotification(latitude: Double, longitude: Double) {
         val notification = NotificationCompat.Builder(this, NOTIFICATION_CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.ic_dialog_map)
+            .setSmallIcon(android.R.drawable.btn_star)
             .setContentTitle("Your Location")
             .setContentText("Lat: $latitude, Lon: $longitude")
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)
